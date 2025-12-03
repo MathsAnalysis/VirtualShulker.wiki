@@ -36,8 +36,6 @@ The plugin provides several commands to interact with virtual shulker boxes.
 
 | Command            | Description                                  | Permission         |
 |--------------------|----------------------------------------------|--------------------|
-| `/vshulker open`   | Opens your virtual shulker box               | `virtualshulker.open` |
-| `/vshulker give <player>` | Gives a virtual shulker to specified player | `virtualshulker.give` |
 | `/vshulker reload` | Reloads the plugin configuration             | `virtualshulker.reload` |
 
 Use `/vshulker help` to display all available commands.
@@ -49,7 +47,6 @@ Use `/vshulker help` to display all available commands.
 Assign the following permissions to control access:
 
 - `virtualshulker.open` – Allows opening your virtual shulker box.
-- `virtualshulker.give` – Allows giving virtual shulker boxes to other players.
 - `virtualshulker.reload` – Allows reloading the plugin configuration.
 
 ---
