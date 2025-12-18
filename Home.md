@@ -152,8 +152,10 @@ All commands support the `/vs` alias as a shortcut for `/virtualshulker`.
 
 | Permission | Description | Default |
 |------------|-------------|---------|
-| `virtualshulker.use` | Allows opening virtual shulker boxes | Configurable (see below) |
-| `virtualshulker.admin` | Access to all admin commands | OP only |
+| `virtualshulker.command.use` | Allows opening virtual shulker boxes | Configurable (see below) |
+| `virtualshulker.command.reload` | Access to all admin commands | OP only |
+| `virtualshulker.command.reload` | Access to all admin commands | OP only |
+| `virtualshulker.command.reload` | Access to all admin commands | OP only |
 
 ### Permission Configuration
 
