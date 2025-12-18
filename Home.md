@@ -334,17 +334,17 @@ VirtualShulker features one of the most advanced anti-duplication systems availa
 
 ```
 ┌─────────────────────────────────────┐
-│   Layer 1: Transaction Tracking    │ ← Records every action
+│   Layer 1: Transaction Tracking     │ ← Records every action
 ├─────────────────────────────────────┤
-│   Layer 2: NBT Validation          │ ← Validates item data
+│   Layer 2: NBT Validation           │ ← Validates item data
 ├─────────────────────────────────────┤
-│   Layer 3: Inventory Snapshot      │ ← SHA-256 hashing
+│   Layer 3: Inventory Snapshot       │ ← SHA-256 hashing
 ├─────────────────────────────────────┤
-│   Layer 4: Continuous Validation   │ ← Every tick (20Hz)
+│   Layer 4: Continuous Validation    │ ← Every tick (20Hz)
 ├─────────────────────────────────────┤
-│   Layer 5: Session Integrity       │ ← Slot tracking
+│   Layer 5: Session Integrity        │ ← Slot tracking
 ├─────────────────────────────────────┤
-│   Layer 6: Multi-Point Saving      │ ← Checkpoint system
+│   Layer 6: Multi-Point Saving       │ ← Checkpoint system
 └─────────────────────────────────────┘
 ```
 
